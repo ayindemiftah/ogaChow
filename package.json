@@ -15,12 +15,17 @@
   "devDependencies": {
     "nodemon": "^3.1.15"
   },
-    "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/ayindemiftah/ogaChow.git"
   },
   "bugs": {
     "url": "https://github.com/ayindemiftah/ogaChow/issues"
   },
-  "homepage": "https://github.com/ayindemiftah/ogaChow#readme"
+  "homepage": "https://github.com/ayindemiftah/ogaChow#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.14.2"
+  }
 }
